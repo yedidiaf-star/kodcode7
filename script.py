@@ -1,3 +1,4 @@
 students = [
     "Shtiner"
+    "Noam Baharir"
 ]
