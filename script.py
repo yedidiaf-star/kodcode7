@@ -1,3 +1,3 @@
 students = [
-    "Shtiner" 
+    "Shtiner" , "wasner"
 ]
