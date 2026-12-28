@@ -1,3 +1,5 @@
 students = [
-    "Shtiner" , "Wasner", "inon",
+
+    "Noam Baharir", "Shtiner" , "Wasner" ,"Jonathan_Jacob", "Raziel", "inon"
+
 ]
